@@ -12,12 +12,12 @@
 
 ## About
 
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Hi, I'm **Hoang**
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Information Technology Student @ University of Education, UDN (UED)
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Java Developer & Database Enthusiast
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Da Nang, VN
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Currently working on: advanced database systems and full-stack Java applications
-- <img src="verify.png" width="18" height="18" align="absmiddle"/> Learning: RESTful APIs, Microservices, AI/ML
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Hi, I'm **Hoang**<br>
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Information Technology Student @ University of Education, UDN (UED)<br>
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Java Developer & Database Enthusiast<br>
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Da Nang, VN<br>
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Currently working on: advanced database systems and full-stack Java applications<br>
+<img src="verify.png" width="18" height="18" align="absmiddle"/> Learning: RESTful APIs, Microservices, AI/ML<br>
 
 ## Tech
 
