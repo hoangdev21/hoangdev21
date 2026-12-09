@@ -7,17 +7,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_Work-555555?style=flat-square&logo=briefcase&logoColor=white&labelColor=555555" alt="Open to Work"/>
+  <img src="whale.svg" width="120" alt="Whale"/>
 </p>
 
 ## About
 
-- 👋 Hi, I'm **Hoang**
-- 🎓 Information Technology Student @ University of Education, UDN (UED)
-- 🧠 Java Developer & Database Enthusiast
-- 📍 Da Nang, VN
-- 🔭 Currently working on: advanced database systems and full-stack Java applications
-- 🌱 Learning: RESTful APIs, Microservices, AI/ML
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Hi, I'm **Hoang**
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Information Technology Student @ University of Education, UDN (UED)
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Java Developer & Database Enthusiast
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Da Nang, VN
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Currently working on: advanced database systems and full-stack Java applications
+- <img src="verify.png" width="18" height="18" align="absmiddle"/> Learning: RESTful APIs, Microservices, AI/ML
 
 ## Tech
 
@@ -42,6 +42,6 @@
 
 ## Links
 
-- TikTok: [https://www.tiktok.com/@cobietbuondau_](https://www.tiktok.com/@_nghoangg21_)
+- TikTok: [https://www.tiktok.com/@\_nghoangg21\_](https://www.tiktok.com/@_nghoangg21_)
 - Facebook: [https://www.facebook.com/hoangmis21](https://www.facebook.com/hoangmis21)
 - Beacons: [https://beacons.ai/misdev21](https://beacons.ai/misdev21)
